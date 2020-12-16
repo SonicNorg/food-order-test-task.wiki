@@ -1,12 +1,13 @@
 ## Пример конфига в Consul KV
-### ВНИМАНИЕ! Тут нужен PostgreSQL
+### ВНИМАНИЕ! Тут нужен PostgreSQL, также конфиг может быть дополнен/расширен по усмотрению/по необходимости
 ```yaml
-spring:datasource.url=jdbc:mysql://localhost:3306/test  
+spring:  
   datasource:
-    username=dbuser  
-    password=dbpass  
-    driver-class-name=com.mysql.jdbc.Driver  
-  jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect  
+    url: jdbc:mysql://localhost:3306/test
+    username: dbuser  
+    password: dbpass  
+    driver-class-name: com.mysql.jdbc.Driver  
+  jpa.database-platform: org.hibernate.dialect.MySQL5InnoDBDialect  
 ```
 
 ## Стек
