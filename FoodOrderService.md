@@ -7,6 +7,8 @@ restaurants:
   - Blinchiki
 ```
 
+Список ресторанов должен подгружаться без рестарта, для этого потребуется ручное создание/уничтожение бинов-клиентов согласно нижеуказанной инструкции, а для этого нужно будет ловить событие обновления конфига, по факту которого обновлять бины. Либо, возможно, получится обновлять список клиентов с помощью https://cloud.spring.io/spring-cloud-static/spring-cloud.html#_refresh_scope  
+
 ## Создание нескольких фейн-клиентов с одинаковым АПИ для обращения к разным ресторанам
 https://cloud.spring.io/spring-cloud-netflix/multi/multi_spring-cloud-feign.html#_creating_feign_clients_manually
 
