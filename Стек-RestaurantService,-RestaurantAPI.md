@@ -4,6 +4,7 @@
 1. Spring Cloud
 1. Spring retry
 1. Spring open-feign
+1. Spring-actuator
 1. Spring-JDBC (никакого Hibernate!)
 1. Спеки в OpenApi 3
 1. Все конфиги только в yaml
