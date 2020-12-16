@@ -1,10 +1,13 @@
 ## Пример конфига в Consul KV
 ### ВНИМАНИЕ! Тут нужен PostgreSQL
-spring.datasource.url=jdbc:mysql://localhost:3306/test  
-spring.datasource.username=dbuser  
-spring.datasource.password=dbpass  
-spring.datasource.driver-class-name=com.mysql.jdbc.Driver  
-spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect  
+```yaml
+spring:datasource.url=jdbc:mysql://localhost:3306/test  
+  datasource:
+    username=dbuser  
+    password=dbpass  
+    driver-class-name=com.mysql.jdbc.Driver  
+  jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect  
+```
 
 ## Стек
 1. Java 11
