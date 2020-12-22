@@ -11,8 +11,8 @@
 
 ### Запуск и взаимодействие:
 Рестораны запускаются с передачей имени, под которым они зарегаются в Консуле, и кода ресторана (тип int, юзается как ключ в БД), переданного в `main(String[] args)`:  
-`java -Dspring.application.name="BurgerKing" -jar restaurantService.jar 1001`  
-`java -Dspring.application.name="KFC" -jar restaurantService.jar 1002`  
+`java -Dspring.application.name="BurgerKing" -jar restaurantService.jar --dbId=1001`  
+`java -Dspring.application.name="KFC" -jar restaurantService.jar --dbId=1002`  
 Сервис запускается с дефолтным именем, заданным в конфиг-файле в коде проекта:  
 `java -jar foodService.jar`  
 Всем сервисам стандартными спринговыми средствами при старте можно передать урл Консула:  
