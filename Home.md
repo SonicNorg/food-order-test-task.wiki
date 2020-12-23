@@ -10,9 +10,11 @@
 1. Каждый модуль должен собираться в jar-артефакт, API не должен содержать метод main (он будет использоваться только как зависимость: FoodOrderService будет юзать оттуда клиент, а RestaurantService - имплементить это АПИ в своем @RestController.
 
 ### Запуск и взаимодействие:
-Рестораны запускаются с передачей имени, под которым они зарегаются в Консуле, и кода ресторана (тип int, юзается как ключ в БД), переданного в `main(String[] args)`:  
-`java -Dspring.application.name="BurgerKing" -jar restaurantService.jar --dbId=1001`  
-`java -Dspring.application.name="KFC" -jar restaurantService.jar --dbId=1002`  
+Рестораны запускаются с передачей имени, под которым они зарегаются в Консуле, и кода ресторана (тип int, юзается как ключ в БД), переданного в `main(String[] args)`, либо как переменная окружения:  
+`java -Dspring.application.name="BurgerKing" -jar restaurantService.jar --restaId=1001`  
+`java -Dspring.application.name="KFC" -jar restaurantService.jar --restaId=1002`  
+или
+`java -Dspring.application.name="KFC" -DrestaId=1002 -jar restaurantService.jar`  
 Сервис запускается с дефолтным именем, заданным в конфиг-файле в коде проекта:  
 `java -jar foodService.jar`  
 Всем сервисам стандартными спринговыми средствами при старте можно передать урл Консула:  
